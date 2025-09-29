@@ -26,7 +26,7 @@ systemctl restart postgresql@17-main.service
 # logout as postgres user
 exit
 
-vim /etc/postrgesql/17/main/pg_hba.conf
+vim /etc/postrgesql/17/main/pg_hba.conf (md5=login with password (psql -U your_new_username), peer=login with current linux username)
 # Database administrative login by Unix domain socket
 local   all             postgres                                md5
 
